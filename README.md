@@ -3,11 +3,17 @@
 </h1>
 
 <p align="center">
- <a href='https://arxiv.org/abs/2502.04176'><img src='https://img.shields.io/badge/arXiv-2502.04176-b31b1b.svg'></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href='https://arxiv.org/abs/2502.04176'>
+    <img src='https://img.shields.io/badge/arXiv-2502.04176-b31b1b.svg'>
+  </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
- <a href="https://opensource.org/license/apache-2-0">
+  <a href="https://huggingface.co/datasets/MRAMG/MRAMG-Bench">
+    <img alt="HF Dataset" src="https://img.shields.io/badge/HF%20Dataset-MRAMG--Bench-blue?logo=huggingface&logoColor=white">
+  </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+  <a href="https://opensource.org/license/apache-2-0">
     <img alt="Apache 2.0 License" src="https://img.shields.io/badge/License-Apache_2.0-4285f4.svg?logo=apache">
-</a>
+  </a>
 </p>
 
 Dataset available at: [Download MRAMG-Bench Dataset](https://huggingface.co/datasets/MRAMG/MRAMG-Bench)
