@@ -1,3 +1,23 @@
+<h1 align="center">
+    MRAMG-Bench: A Comprehensive Benchmark for Advancing Multimodal Retrieval-Augmented Multimodal Generation
+</h1>
+
+<p align="center">
+ <a href='https://arxiv.org/abs/2502.04176'><img src='https://img.shields.io/badge/arXiv-2502.04176-b31b1b.svg'></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+ <a href="https://opensource.org/license/apache-2-0">
+    <img alt="Apache 2.0 License" src="https://img.shields.io/badge/License-Apache_2.0-4285f4.svg?logo=apache">
+</a>
+</p>
+
+Official implementation of our [MRAMG-Bench](https://arxiv.org/abs/2502.04176) method for advancing multimodal retrieval-augmented multimodal generation systems. 
+
+Affiliation: Peking University, Huawei Cloud
+</p>
+
+
+
+
 # MRAMG-Bench: A BeyondText Benchmark for Multimodal Retrieval-Augmented Multimodal Generation
 
 
