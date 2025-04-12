@@ -10,7 +10,7 @@
 </a>
 </p>
 
-Official implementation of our [MRAMG-Bench](https://arxiv.org/abs/2502.04176) method for advancing multimodal retrieval-augmented multimodal generation systems. 
+Official implementation of our [MRAMG-Bench](https://arxiv.org/abs/2502.04176) benchmark for advancing multimodal retrieval-augmented multimodal generation systems. 
 
 Affiliation: Peking University, Huawei Cloud
 </p>
