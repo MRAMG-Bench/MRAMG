@@ -11,10 +11,15 @@
     <img alt="HF Dataset" src="https://img.shields.io/badge/HF%20Dataset-MRAMG--Bench-FFD21F?logo=huggingface">
   </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
+  <a href="https://sigir.org/sigir2025/">
+    <img alt="SIGIR 2025" src="https://img.shields.io/badge/Accepted%20at-SIGIR%202025-9a1f63.svg?logo=semantic-release">
+  </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
   <a href="https://opensource.org/license/apache-2-0">
     <img alt="Apache 2.0 License" src="https://img.shields.io/badge/License-Apache_2.0-4285f4.svg?logo=apache">
   </a>
 </p>
+
 
 
 Dataset available at: [Download MRAMG-Bench Dataset](https://huggingface.co/datasets/MRAMG/MRAMG-Bench)
