@@ -8,13 +8,14 @@
   </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
   <a href="https://huggingface.co/datasets/MRAMG/MRAMG-Bench">
-    <img alt="HF Dataset" src="https://img.shields.io/badge/HF%20Dataset-MRAMG--Bench-FFD21F?logo=huggingface&logoColor=black">
+    <img alt="HF Dataset" src="https://img.shields.io/badge/HF%20Dataset-MRAMG--Bench-FFD21F?logo=huggingface">
   </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
   <a href="https://opensource.org/license/apache-2-0">
     <img alt="Apache 2.0 License" src="https://img.shields.io/badge/License-Apache_2.0-4285f4.svg?logo=apache">
   </a>
 </p>
+
 
 Dataset available at: [Download MRAMG-Bench Dataset](https://huggingface.co/datasets/MRAMG/MRAMG-Bench)
 
