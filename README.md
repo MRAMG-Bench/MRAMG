@@ -22,11 +22,9 @@
 
 
 
-Dataset available at: [Download MRAMG-Bench Dataset](https://huggingface.co/datasets/MRAMG/MRAMG-Bench)
 
-Official implementation of our [MRAMG-Bench](https://arxiv.org/abs/2502.04176) benchmark for advancing multimodal retrieval augmented multimodal generation systems. 
-
-Affiliation: Peking University, Huawei Cloud
+<p>
+  <em>Official implementation of our <a href="https://arxiv.org/abs/2502.04176">MRAMG-Bench</a> benchmark for advancing multimodal retrieval augmented multimodal generation systems.</em>
 </p>
 
 
