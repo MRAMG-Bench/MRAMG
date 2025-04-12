@@ -8,7 +8,7 @@
   </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
   <a href="https://huggingface.co/datasets/MRAMG/MRAMG-Bench">
-    <img alt="HF Dataset" src="https://img.shields.io/badge/HF%20Dataset-MRAMG--Bench-blue?logo=huggingface&logoColor=white">
+    <img alt="HF Dataset" src="https://img.shields.io/badge/HF%20Dataset-MRAMG--Bench-FFD21F?logo=huggingface&logoColor=black">
   </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
   <a href="https://opensource.org/license/apache-2-0">
